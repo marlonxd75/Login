@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #091921;
+}
+
+.wrapper {
+    position: relative;
+    width: 420px;
+    min-height: 520px;
+    background: #091921;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #001e2d;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+    padding: 30px 0;
+}
+
+.wrapper:hover {
+    border: 2px solid #00efff;
+    box-shadow: 0 0 20px #00efff,
+                inset 0 0 20px #00efff;
+}
+
+
+.form-box {
+    display: none;
+    width: 100%;
+    padding: 0 40px;
+}
+
+.form-box.active {
+    display: block;
+}
+
+.wrapper h2 {
+    font-size: 1.8em;
+    color: #fff;
+    text-align: center;
+    transition: 0.5s;
+}
+
+.wrapper:hover h2 {
+    color: #00efff;
+    text-shadow: 0 0 10px #00efff;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 45px;
+    background: transparent;
+    border: 2px solid #001e2d;
+    outline: none;
+    border-radius: 40px;
+    font-size: 0.95em;
+    color: #fff;
+    padding: 0 45px 0 20px;
+    transition: 0.5s;
+}
+
+.wrapper:hover .input-box input {
+    border: 2px solid #00efff;
+    box-shadow: inset 0 0 8px #00efff;
+}
+
+.input-box input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2em;
+    color: #fff;
+    transition: 0.5s;
+}
+
+.wrapper:hover .input-box i {
+    color: #00efff;
+}
+
+.remember-forgot {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 0.85em;
+    margin: -10px 0 15px;
+}
+
+.remember-forgot a, .register-link a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.remember-forgot a:hover, .register-link a:hover {
+    text-decoration: underline;
+    color: #00efff;
+}
+
+.btn {
+    width: 100%;
+    height: 45px;
+    background: #001e2d;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 1em;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.5s;
+}
+
+.wrapper:hover .btn {
+    background: #00efff;
+    color: #091921;
+    box-shadow: 0 0 10px #00efff, 0 0 30px #00efff;
+}
+
+
+.social-login {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.social-login p {
+    color: #fff;
+    font-size: 0.85em;
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-btn {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #001e2d;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 1.3em;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.wrapper:hover .social-btn {
+    border-color: #00efff;
+    color: #00efff;
+    box-shadow: 0 0 10px #00efff;
+}
+
+.social-btn:hover {
+    background: #00efff;
+    color: #091921 !important;
+}
+
+.register-link {
+    font-size: 0.85em;
+    color: #fff;
+    text-align: center;
+    margin-top: 20px;
+}
